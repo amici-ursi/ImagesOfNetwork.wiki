@@ -1,4 +1,4 @@
-Entrypoints are the tools that we use for managing the network.
+[Entrypoints](https://github.com/amici-ursi/ImagesOfNetwork/blob/master/images_of/entrypoints/blacklist_requests.py) are the tools that we use for managing the network.
 
 * audit_modlog: reviews the modlog for inactive moderators
 * audit_mods: finds child subreddits without non-default moderators, and moderators that are not on the parent's subreddit's mod team.
