@@ -1,3 +1,3 @@
-[blacklist requests](https://github.com/amici-ursi/ImagesOfNetwork/blob/master/images_of/entrypoints/blacklist_requests.py) checks for blacklist requests in the parent's modmail and adds the user to the blacklist. 
+[blacklist_requests](https://github.com/amici-ursi/ImagesOfNetwork/blob/master/images_of/entrypoints/blacklist_requests.py) checks for blacklist requests in the parent's modmail and adds the user to the blacklist. 
 
 It checks for any message without replies for the phrase "blacklist me". If the user is not on the blacklist, then it adds them to the blacklist and replies to the message with a confirmation. If the user is already on the blacklist, then it replies with a statement to that effect.
