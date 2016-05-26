@@ -1,7 +1,7 @@
 [Entrypoints](https://github.com/amici-ursi/ImagesOfNetwork/blob/master/images_of/entrypoints/blacklist_requests.py) are the tools that we use for managing the network.
 
 * audit_modlog: reviews the modlog for inactive moderators
-* audit_mods: finds child subreddits without non-default moderators, and moderators that are not on the parent's subreddit's mod team.
+* audit_mods: finds child subreddits without non-default moderators, and moderators that are not on the parent subreddit's mod team.
 * blacklist_requests: processes blacklist requests in the parent subreddit's modmail.
 * bot: finds and crossposts relevant content.
 * bulkmail: sends a message to each child subreddit's modmail.
