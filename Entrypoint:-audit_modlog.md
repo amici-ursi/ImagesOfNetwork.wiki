@@ -2,4 +2,4 @@
 
 Options:
 
-* `--history-days`: How many days back into the modlog run. The default is 60 days. The max is 90.
+* `--history-days`: How many days back into the modlog to review. The default is 60 days. The max is 90.
